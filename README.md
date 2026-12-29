@@ -18,6 +18,7 @@
     - [Editors](#editors)
     - [Email Utilities](#email-utilities)
     - [Finder](#finder)
+    - [Food](#food)
     - [Games](#games)
     - [Graphics](#graphics)
     - [News Readers](#news-readers)
@@ -169,6 +170,10 @@
 - [TotalFinder](http://totalfinder.binaryage.com/) - A powerful alternative to Finder.
 - [XtraFinder](https://www.trankynam.com/xtrafinder/) - Adds useful features to Finder. ![Freeware][Freeware Icon]
 
+
+### Food
+
+- [Fogón](https://apps.apple.com/de/app/fog%C3%B3n/id6762530017?l=en-GB) - A private, native recipe library for macOS and iOS that syncs with your private icloud account. [![Open-Source Software][OSS Icon]](https://gitlab.com/mezger/fogon) ![Freeware][Freeware Icon]
 
 ### Games
 
